@@ -20,7 +20,7 @@ const LowClub = () => {
       id: 1,
       app: "PIX",
       title: "Transferência PIX Recebida",
-      message: "Você recebeu uma transferência de R$25",
+      message: "Você recebeu uma transferência de R$250",
       position: { top: "10%", left: "5%" },
       delay: 0,
       zIndex: 10,
